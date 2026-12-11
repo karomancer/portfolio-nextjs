@@ -7,7 +7,7 @@ collaborators:
   - "[Ruby Grove](https://rubygrovemusic.com/)"
 class: The New Arcade
 date: 2023-06-22T17:27:28.000Z
-updated: 2026-09-27T12:00:00.000Z
+updated: 2026-12-07T12:00:00.000Z
 preview: /optimized/portfolio/uddermayhem/FzF7fARWAAEZaYy.webp
 cover: /optimized/portfolio/uddermayhem/title.webp
 og_preview: /optimized/portfolio/uddermayhem/FzF7fARWAAEZaYy.jpg
@@ -47,6 +47,16 @@ piece_type:
 It started as a midterm at NYU's ITP in 2023 and never really stopped. Since then the cow has had two bodies and three udders, and has been played by a few thousand people at the ITP Spring Show, Currents New Media in Santa Fe, Coney Island Maker Faire, MAGFest, Warped Inputs at GDC, and most recently Bay Area Maker Faire. The version below is the one that travels now, and the chapter after it is how it got here.
 
 **Latest stop: [Bay Area Maker Faire](https://makerfaire.com/bay-area/), September 25–27, 2026.** Next one to be announced.
+
+### As seen in Make: magazine
+
+You can now build your own udder. I wrote the whole thing up as a how-to for *Make:*, and it ran in print in Volume 99 and on the front page of their website as [Udderly Fantastic Game Controller](https://makezine.com/projects/udderly-fantastic-game-controller/), right next to a cardboard Star Wars control panel.
+
+![The opening spread of Udderly Fantastic Game Controller in Make: magazine, with a photo of the cow cabinet on a show floor and an inset of hands squeezing the udder](/optimized/portfolio/uddermayhem/make_spread_opening.webp)
+
+| | |
+| -- | -- |
+| ![The Make: website front page, with Udderly Fantastic Game Controller under Projects From the Pages of Make: Magazine](/optimized/portfolio/uddermayhem/make_front_page.webp "The front page. Find the cow.") | ![The masthead page of Make: magazine, with Karina Chow in the contributors column recommending boba straws as funnels, pipettes, parts pickers, casting cores and shims](/optimized/portfolio/uddermayhem/make_contributor.webp "They asked for the best bang-for-your-buck tool. I said boba straws, and I stand by it.") |
 
 <!-- collapse:How it started (2023) -->
 
@@ -524,7 +534,9 @@ MAGFest settled it: anything mechanical inside a teat gets destroyed. The third 
 
 ![Photograph of a gloved hand pressing a force-sensitive resistor down into polyurethane foam rising inside the pink silicone udder](/optimized/portfolio/uddermayhem/v25_foam_cast.webp)
 
-It is the most robust version yet, and the first one I'd trust to survive a Maker Faire without a repair kit. I wrote the full build up as a how-to for *Make:* magazine, which is coming soon. Until then, the mold files, the mounting template and the sensor test sketch are in the [MakeMagazine folder of the repo](https://github.com/karomancer/uddermayhem/tree/main/MakeMagazine).
+It is the most robust version yet, and the first one I'd trust to survive a Maker Faire without a repair kit. I wrote the full build up as [a how-to for *Make:* magazine](https://makezine.com/projects/udderly-fantastic-game-controller/). The mold files, the mounting template and the sensor test sketch are in the [MakeMagazine folder of the repo](https://github.com/karomancer/uddermayhem/tree/main/MakeMagazine).
+
+![The second spread of the Make: article, covering the sensor circuit, casting the foam interior and turning the udder into a keyboard](/optimized/portfolio/uddermayhem/make_spread_build.webp)
 
 ### What changed in the game
 
