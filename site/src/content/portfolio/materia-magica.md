@@ -44,7 +44,7 @@ Here is the org chart, truthfully. Materia Magica has its own team and its own p
 
 The game needed "a visually interesting animation that conveys lunar data" about its two moons, since the moons affect gameplay. The brief came with homework attached: in-game lore files on the two moons, Trigael and Marabah, as well as information about portals, known as worldgates, that can teleport you to other realms, and an adventuring guide about the general world of Alyria.
 
-In the game, you check the moons by typing TIME, but in the effort to modernize the game's website, the team expressed a desire for the same information as an interactive instrument on the homepage.
+In the game, you check the moons by typing `time`, but in the effort to modernize the game's website, the team expressed a desire for the same information as an interactive instrument on the homepage.
 
 ## The process
 
