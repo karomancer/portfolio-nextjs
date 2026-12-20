@@ -56,7 +56,7 @@
       content: "";
       display: block;
       position: absolute;
-      width: calc(var(--siteWidth) + 2rem);
+      width: min(var(--siteWidth) + 2rem, 100vw - 1rem);
       margin-left: 1rem;
       border-top: 0.25rem solid var(--teal);
 
@@ -438,7 +438,7 @@ p > .p-with-images {
     content: "";
     display: block;
     position: absolute;
-    width: calc(var(--siteWidth) + 2rem);
+    width: min(var(--siteWidth) + 2rem, 100vw - 1rem);
     margin-left: 1rem;
     border-top: 0.25rem solid var(--teal);
 

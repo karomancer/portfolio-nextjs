@@ -11,6 +11,7 @@
 .venn-section {
   height: calc(100vh + 16vw);
   padding: 4rem 0;
+  overflow-x: clip;
 
   p {
     margin-top: 0;

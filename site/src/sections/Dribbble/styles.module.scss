@@ -134,7 +134,7 @@ $shotHeight: 14rem;
   }
 
   &:nth-child(5) {
-    width: $shotHeight;
+    width: min($shotHeight, 18vw);
     margin-top: 50%;
 
     @include breakpoint("<=medium") {
