@@ -1,5 +1,7 @@
 // Doubled so these rules outrank the site-wide list and paragraph styles.
 .frame.frame {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
   container-type: inline-size;
   color: #371f2f;
   font-family: var(--if-body), sans-serif;
