@@ -378,12 +378,6 @@ export default function ImpactSlider() {
 
   return (
     <div ref={ref} className={styles.section}>
-      <p className={styles.heading}>Taking a bite out of food waste</p>
-      <p className={styles.intro}>
-        35% of the U.S. food supply went unsold or uneaten in 2019. When you
-        shop with Imperfect, you save food from waste, which conserves the
-        resources that go into growing it.
-      </p>
       <div className={styles.impacts}>
         <ul className={styles.list}>
           <ImpactStat

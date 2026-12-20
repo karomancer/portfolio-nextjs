@@ -18,26 +18,8 @@
     white-space: nowrap;
   }
 
-  .heading {
-    max-width: 12em;
-    margin: 0 auto;
-    padding: 0 16px;
-    font-family: var(--if-display), sans-serif;
-    font-size: 32px;
-    font-weight: 800;
-    line-height: 1.25;
-  }
-
-  .intro {
-    max-width: 27em;
-    margin: 20px auto 0;
-    padding: 0 16px;
-    line-height: 1.75;
-  }
-
   .impacts {
     position: relative;
-    margin-top: 24px;
     padding: 64px 0 72px;
     border-radius: 72px 48px 88px 56px;
     background: #c6e8eb;
@@ -225,16 +207,7 @@
   }
 
   @container (min-width: 860px) {
-    .heading {
-      font-size: 40px;
-    }
-
-    .intro {
-      font-size: 18px;
-    }
-
     .impacts {
-      margin-top: 24px;
       padding: 96px 0 92px;
       border-radius: 0;
       background: url("/optimized/portfolio/imperfect-foods/interactive/impact/background.svg")
