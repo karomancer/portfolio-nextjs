@@ -47,16 +47,14 @@ By the time they reached out, Imperfect Foods had already invested in an extensi
 
 Due to my background in web accessibility, we also wanted to ensure each component was accessible via keyboard and screen readers.
 
-Three of us worked on this project. I acted as technical lead and helped mentor and direct the other two people on the project. We worked on a few of the components that are currently still on their site, namely...
+Three of us worked on this project. I acted as technical lead and helped mentor and direct the other two people on the project. We worked on a few of the components for their marketing site, namely the three below. The artwork came from Imperfect's own brand designer, and our job was to make it move. These versions are rebuilt from the production code, so go ahead and press the buttons.
 
 ### Pantry Component
-A carousel which simply scrolls through product categories, each slide animating with a background wipe and fade in foreground object.
+A carousel which steps through product categories, recoloring the whole section to match each photo.
 
-This component was Cory (Jason) Alvernaz's baby, and with my help, he was able to program in the swipe animations as well as the automatic playing feature.
+This component was Cory (Jason) Alvernaz's baby, and with my help, he was able to program in the aisle picker as well as the automatic playing feature.
 
-| | |
-| -- | -- |
-| ![](/optimized/portfolio/imperfect-foods/pantry.mp4) | ![](/optimized/portfolio/imperfect-foods/pantrymobile.mp4) |
+<!-- tool:pantry-carousel -->
 
 
 ### Badge Carousel
@@ -64,9 +62,7 @@ A carousel with large buttons in a semi circle along the left that users can cli
 
 Rob Kayson and I worked on this together, and he knocked it out of the park. The trickiest parts was animating so many disparate SVGs to work perfectly in harmony without a hitch and to align the badges perfectly in a semi circle. It was fun to dust off our high school geometry knowledge!
 
-| | |
-| -- | -- |
-| ![](/optimized/portfolio/imperfect-foods/badgecarousel.mp4) | ![](/optimized/portfolio/imperfect-foods/badgecarouselmobile.mp4) | 
+<!-- tool:badge-carousel -->
 
 
 ### Impact Slider
@@ -82,10 +78,8 @@ This I did completely on my own. The scrolling numbers were done with pure JavaS
 </div>
 ```
 
-| | |
-| -- | -- |
-| ![](/optimized/portfolio/imperfect-foods/impactslider.mp4) | ![](/optimized/portfolio/imperfect-foods/impactslidermobile.mp4) | 
+<!-- tool:impact-slider -->
 
 --- 
 
-If you'd like to know more, you can check out [Mutation's documentation of the same project](https://mutations.ltd/work/imperfect-foods-partnering-to-implement-interactive-new-site/) or even the website live on [Imperfect Food's main marketing page](https://www.imperfectfoods.com/).
+If you'd like to know more, you can check out [Mutation's documentation of the same project](https://mutations.ltd/work/imperfect-foods-partnering-to-implement-interactive-new-site/).

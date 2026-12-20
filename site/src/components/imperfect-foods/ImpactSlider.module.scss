@@ -1,0 +1,229 @@
+// Doubled so these rules outrank the site-wide list and paragraph styles.
+.section.section {
+  --move: 2s;
+  container-type: inline-size;
+  position: relative;
+  overflow: hidden;
+  padding: 24px 0 8px;
+  color: #371f2f;
+  font-family: var(--if-body), sans-serif;
+  text-align: center;
+
+  .srOnly {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .impacts {
+    position: relative;
+    padding: 64px 0 72px;
+    border-radius: 72px 48px 88px 56px;
+    background: #c6e8eb;
+  }
+
+  .list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 24px;
+    max-width: 400px;
+    margin: 0 auto 32px;
+  }
+
+  .circle {
+    position: relative;
+    width: 145px;
+    height: 145px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #fff;
+  }
+
+  .clipped {
+    clip-path: circle(50%);
+  }
+
+  .foodBox {
+    position: absolute;
+    inset: 0 0 12px;
+    transform-origin: center 40%;
+    transition: transform var(--move) ease;
+  }
+
+  .box {
+    position: absolute;
+    bottom: -16px;
+    left: 0;
+    width: 100%;
+  }
+
+  .grocery {
+    position: absolute;
+    transition: transform var(--move) ease;
+  }
+
+  .drop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition:
+      transform var(--move) ease,
+      opacity 1s ease-out;
+  }
+
+  .waterline {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    max-width: none;
+  }
+
+  .waterline path {
+    transition: transform var(--move) ease;
+  }
+
+  .watch {
+    position: absolute;
+    inset: 0;
+    background: url("/optimized/portfolio/imperfect-foods/interactive/impact/wristwatch.svg")
+      center no-repeat;
+    transition: transform var(--move) ease;
+  }
+
+  .hand {
+    position: absolute;
+    left: 50%;
+    max-width: none;
+    transform-origin: center 75%;
+    transition: transform var(--move) ease-in-out;
+  }
+
+  .cloud {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition:
+      transform var(--move) ease,
+      opacity var(--move) ease;
+  }
+
+  .amount {
+    color: #b32274;
+    font-family: var(--if-display), sans-serif;
+    font-size: clamp(20px, 7.4cqw, 28px);
+    font-weight: 800;
+  }
+
+  .reels {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+  }
+
+  .units {
+    margin-left: 0.25em;
+    white-space: nowrap;
+  }
+
+  .label {
+    font-size: 16px;
+  }
+
+  .track {
+    position: relative;
+    width: min(400px, calc(100% - 48px));
+    height: 32px;
+    margin: 0 auto;
+    border: 6px solid #fff;
+    border-radius: 16px;
+    background: #e6e6e6;
+    cursor: pointer;
+    touch-action: pan-y;
+  }
+
+  .fill {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: calc(44px + (100% - 88px) * var(--at));
+    border-radius: 10px 0 0 10px;
+    background: #699f3d;
+    transition: width 0.2s ease;
+  }
+
+  .stop {
+    position: absolute;
+    top: 50%;
+    left: calc(44px + (100% - 88px) * var(--stop));
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #371f2f;
+    opacity: 0.3;
+    transform: translate(-50%, -50%);
+  }
+
+  .handle {
+    position: absolute;
+    top: 50%;
+    left: calc((100% - 88px) * var(--at));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: grab;
+    transform: translateY(-50%);
+    transition:
+      left 0.2s ease,
+      box-shadow 0.2s ease-in;
+    user-select: none;
+  }
+
+  .handle:hover,
+  .handle:active {
+    box-shadow: 0 4px 6px rgb(55 31 47 / 24%);
+  }
+
+  .handle:active {
+    cursor: grabbing;
+  }
+
+  .handle:focus-visible {
+    outline: 3px solid #1255cc;
+  }
+
+  .instructions {
+    margin-top: 8px;
+    font-family: var(--if-hand), cursive;
+    font-size: 30px;
+  }
+
+  @container (min-width: 860px) {
+    .impacts {
+      padding: 96px 0 92px;
+      border-radius: 0;
+      background: url("/optimized/portfolio/imperfect-foods/interactive/impact/background.svg")
+        center / 100% 100% no-repeat;
+    }
+
+    .list {
+      grid-template-columns: repeat(4, 1fr);
+      max-width: 84%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before {
+      transition: none !important;
+    }
+  }
+}

@@ -1,0 +1,316 @@
+// Doubled so these rules outrank the site-wide list and paragraph styles.
+.frame.frame {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  container-type: inline-size;
+  color: #371f2f;
+  font-family: var(--if-body), sans-serif;
+
+  .stage {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 48px 16px 64px;
+    background: var(--background);
+    text-align: center;
+    transition: background 0.5s;
+  }
+
+  .slopes {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    fill: #f8f2ed;
+  }
+
+  .artwork {
+    height: 340px;
+  }
+
+  .piece {
+    display: none;
+  }
+
+  .product {
+    width: auto;
+    height: 100%;
+    margin: 0 auto;
+    animation: product 0.5s both;
+  }
+
+  .circle {
+    display: none;
+  }
+
+  .copy {
+    max-width: 480px;
+    min-height: 290px;
+    margin: 20px auto 0;
+  }
+
+  .fade {
+    animation: fade 1s both;
+  }
+
+  .title {
+    font-family: var(--if-display), sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.3;
+  }
+
+  .subtitle,
+  .explore {
+    font-family: var(--if-hand), cursive;
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .body {
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .badges {
+    display: grid;
+    grid-template-columns: repeat(3, 104px);
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .badges li:nth-child(3n + 2) {
+    margin-top: -10px;
+  }
+
+  .badges li:nth-child(3n) {
+    margin-top: -20px;
+  }
+
+  .badge {
+    position: relative;
+    display: block;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    cursor: pointer;
+    transform: scale(0.9);
+    transition: transform 0.5s;
+  }
+
+  .badge[aria-pressed="true"] {
+    transform: scale(1);
+  }
+
+  .badge:focus-visible {
+    outline: 3px solid #1255cc;
+  }
+
+  .badge svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .icon,
+  .text {
+    position: absolute;
+    inset: 0;
+    background: #371f2f;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: 100% 100%;
+    transition: background 0.5s;
+  }
+
+  .white {
+    fill: #fff;
+    opacity: 0;
+    transition: opacity 0.5s;
+  }
+
+  .ring {
+    fill: #371f2f;
+    fill-opacity: 0.2;
+    transition:
+      fill 0.5s,
+      fill-opacity 0.5s;
+  }
+
+  .center {
+    fill: #371f2f;
+    fill-opacity: 0.2;
+  }
+
+  .hover {
+    fill: var(--badge);
+    transform: scale(0);
+    transform-origin: center;
+    transition: transform 0.5s;
+  }
+
+  .badge[aria-pressed="true"] .white {
+    opacity: 1;
+  }
+
+  .badge[aria-pressed="true"] .ring {
+    fill: var(--badge);
+    fill-opacity: 1;
+  }
+
+  .badge:hover .hover,
+  .badge[aria-pressed="true"] .hover {
+    transform: scale(1);
+  }
+
+  .badge:hover .icon,
+  .badge[aria-pressed="true"] .icon,
+  .badge[aria-pressed="true"] .text {
+    background: #fff;
+  }
+
+  @container (min-width: 860px) {
+    .stage {
+      --u: calc(100cqw / 1920);
+      display: block;
+      height: calc(953 * var(--u));
+      padding: 0;
+      text-align: left;
+    }
+
+    .artwork {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      height: auto;
+    }
+
+    .piece,
+    .product {
+      position: absolute;
+      top: calc(var(--y) * var(--u));
+      left: calc(var(--x) * var(--u));
+      display: block;
+      width: calc(var(--w) * var(--u));
+      height: calc(var(--h) * var(--u));
+      max-width: none;
+      margin: 0;
+    }
+
+    .piece {
+      transform: rotate(var(--to));
+      animation: piece 0.5s both;
+    }
+
+    .piece img {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: contain;
+    }
+
+    .circle {
+      position: absolute;
+      top: calc(72 * var(--u));
+      left: calc(-558 * var(--u));
+      z-index: -1;
+      display: block;
+      width: calc(864 * var(--u));
+      height: calc(864 * var(--u));
+      border-radius: 50%;
+      background: var(--circle);
+      transition: background 0.5s;
+    }
+
+    .copy {
+      position: absolute;
+      top: calc(258 * var(--u));
+      left: calc(372 * var(--u));
+      width: calc(690 * var(--u));
+      max-width: none;
+      min-height: 0;
+      margin: 0;
+    }
+
+    .title {
+      max-width: calc(560 * var(--u));
+      font-size: calc(46 * var(--u));
+    }
+
+    .subtitle {
+      font-size: calc(46 * var(--u));
+    }
+
+    .body {
+      margin-top: 0;
+      font-size: max(12.5px, calc(20 * var(--u)));
+    }
+
+    .explore {
+      position: absolute;
+      top: calc(466 * var(--u));
+      left: calc(26 * var(--u));
+      width: calc(110 * var(--u));
+      font-size: calc(46 * var(--u));
+      line-height: 1.05;
+      text-align: center;
+      transform: rotate(-8deg);
+    }
+
+    .badges {
+      display: block;
+      margin: 0;
+    }
+
+    .badges li,
+    .badges li:nth-child(n) {
+      position: absolute;
+      top: calc(var(--y) * var(--u));
+      left: calc(var(--x) * var(--u));
+      margin: calc(-63.5 * var(--u));
+    }
+
+    .badge {
+      width: calc(127 * var(--u));
+      height: calc(127 * var(--u));
+    }
+  }
+
+  &[data-reveal="hidden"] .piece,
+  &[data-reveal="hidden"] .product,
+  &[data-reveal="hidden"] .fade {
+    animation: none;
+    opacity: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .stage,
+    .stage * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes product {
+  from {
+    opacity: 0;
+    transform: rotate(-5deg) scale(var(--start-scale));
+  }
+}
+
+@keyframes piece {
+  from {
+    opacity: 0;
+    transform: rotate(var(--from)) scale(0.1);
+  }
+}

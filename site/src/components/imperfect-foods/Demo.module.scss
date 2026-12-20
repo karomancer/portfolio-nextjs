@@ -1,0 +1,93 @@
+// Imperfect's own faces (Lufga and a custom hand-lettered one) are licensed to
+// them, so Outfit and Reenie Beanie stand in. Montserrat is the real body face.
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/Montserrat-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/Montserrat-latin.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("/fonts/Outfit-latin.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Reenie Beanie";
+  src: url("/fonts/ReenieBeanie-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+.figure {
+  margin: 2rem 0;
+}
+
+.caption {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  font-style: italic;
+  text-align: center;
+  color: var(--gray);
+}
+
+// globals.scss sets font, weight, and color on every element, which stops them
+// inheriting. Inside a demo they need to come from the demo.
+.canvas {
+  --if-display: "Outfit";
+  --if-hand: "Reenie Beanie";
+  --if-body: "Montserrat";
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+
+  * {
+    font-family: inherit;
+    font-weight: inherit;
+    color: inherit;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  img,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+
+  img {
+    height: auto;
+  }
+
+  button {
+    padding: 0;
+    border: 0;
+    background: none;
+    font-size: inherit;
+    line-height: inherit;
+    text-align: inherit;
+  }
+}
+
+.canvas.canvas {
+  ul,
+  li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
