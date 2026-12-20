@@ -1,4 +1,8 @@
 import EdgeCasesEmbeds from "@/components/EdgeCasesEmbeds";
+import BadgeCarousel from "@/components/imperfect-foods/BadgeCarousel";
+import Demo from "@/components/imperfect-foods/Demo";
+import ImpactSlider from "@/components/imperfect-foods/ImpactSlider";
+import PantryCarousel from "@/components/imperfect-foods/PantryCarousel";
 import LunarClockDemo from "@/components/materia-magica/LunarClockDemo";
 import CascadingDeck from "@/components/supergood/CascadingDeck";
 import HeroToggle from "@/components/supergood/HeroToggle";
@@ -16,6 +20,23 @@ import type { ToolRegistry } from "@/utils/markdownTools";
  * any other.
  */
 const PORTFOLIO_TOOLS: Record<string, ToolRegistry> = {
+  "imperfect-foods": {
+    "pantry-carousel": (
+      <Demo caption="It runs on its own until you pick an aisle.">
+        <PantryCarousel />
+      </Demo>
+    ),
+    "badge-carousel": (
+      <Demo caption="Geometry homework included. Try all six badges.">
+        <BadgeCarousel />
+      </Demo>
+    ),
+    "impact-slider": (
+      <Demo caption="Drag it, or use the arrow keys.">
+        <ImpactSlider />
+      </Demo>
+    ),
+  },
   "materia-magica": {
     "lunar-clock": <LunarClockDemo />,
   },

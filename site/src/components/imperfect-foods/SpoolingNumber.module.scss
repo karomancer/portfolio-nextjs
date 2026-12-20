@@ -1,0 +1,26 @@
+.reels {
+  --row: 48px;
+  display: inline-flex;
+  height: var(--row);
+  overflow: hidden;
+  transition: width 1.8s ease;
+}
+
+.reel {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: 0.62em;
+  line-height: var(--row);
+  text-align: center;
+  transition:
+    transform 2s ease,
+    opacity 1s ease-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reels,
+  .reel {
+    transition: none;
+  }
+}

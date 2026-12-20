@@ -1,0 +1,185 @@
+// Doubled so these rules outrank the site-wide list and paragraph styles.
+.frame.frame {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  container-type: inline-size;
+  color: #371f2f;
+  font-family: var(--if-body), sans-serif;
+
+  .section {
+    position: relative;
+    overflow: hidden;
+    padding: 64px 0 0;
+  }
+
+  .content {
+    position: relative;
+    padding: 0 28px;
+    min-height: 430px;
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .eyebrow {
+    font-family: var(--if-hand), cursive;
+    font-size: 30px;
+    line-height: 1;
+  }
+
+  .playPause {
+    width: 30px;
+    height: 30px;
+    flex: none;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .list {
+    margin-top: 12px;
+  }
+
+  .aisle {
+    position: relative;
+    padding: 4px 0;
+    font-family: var(--if-display), sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.35;
+    cursor: pointer;
+    opacity: 0.73;
+  }
+
+  .aisle:hover,
+  .selected {
+    opacity: 1;
+  }
+
+  .selected::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -14px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #000;
+  }
+
+  .playPause:focus-visible,
+  .aisle:focus-visible {
+    outline: 3px solid #1255cc;
+    outline-offset: 2px;
+  }
+
+  .description {
+    max-width: 260px;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .photos {
+    position: relative;
+    order: 2;
+    aspect-ratio: 1;
+    margin: 0 -8% -2%;
+  }
+
+  .photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .stage {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .waveTop,
+  .waveBottom {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    fill: #fff;
+  }
+
+  .waveTop {
+    top: -1px;
+    height: min(4cqw, 64px);
+  }
+
+  .waveBottom {
+    bottom: -1px;
+    height: min(8.3cqw, 112px);
+  }
+
+  @container (min-width: 640px) {
+    .section {
+      --u: min(1cqw, 11.6px);
+      display: block;
+      height: calc(67.5 * var(--u));
+      padding: 0;
+    }
+
+    .stage {
+      position: relative;
+      width: calc(100 * var(--u));
+      height: 100%;
+      margin: 0 auto;
+    }
+
+    .content {
+      padding: calc(5.2 * var(--u)) 0 0 calc(5.4 * var(--u));
+      min-height: 0;
+    }
+
+    .eyebrow {
+      font-size: calc(3.1 * var(--u));
+    }
+
+    .playPause {
+      width: max(24px, 2.7 * var(--u));
+      height: max(24px, 2.7 * var(--u));
+    }
+
+    .list {
+      margin-top: calc(3.2 * var(--u));
+    }
+
+    .aisle {
+      padding: 0;
+      font-size: calc(3.5 * var(--u));
+      line-height: calc(5.3 * var(--u));
+    }
+
+    .selected::before {
+      left: calc(-1.3 * var(--u));
+      width: calc(0.75 * var(--u));
+      height: calc(0.75 * var(--u));
+    }
+
+    .description {
+      max-width: calc(22 * var(--u));
+      font-size: max(12px, 1.5 * var(--u));
+    }
+
+    .photos {
+      position: absolute;
+      top: calc(-7.4 * var(--u));
+      left: calc(19.2 * var(--u));
+      width: calc(80.8 * var(--u));
+      margin: 0;
+      mask-image: linear-gradient(
+        to right,
+        transparent,
+        #000 10% 94%,
+        transparent
+      );
+    }
+  }
+}
