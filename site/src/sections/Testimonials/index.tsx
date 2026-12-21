@@ -81,7 +81,7 @@ const TESTIMONIALS: Testimonial[] = [
     image: "/images/testimonials/michael-morris.jpg",
     linkedinUrl: "https://www.linkedin.com/in/mdbmorris",
     quote:
-      "Karina joined our fintech startup as one of the first team members and helped shape the UX direction for our trucking payment platform. Her ability to translate complex payment flows into simple, driver-friendly interfaces was invaluable.",
+      "Karina joined our fintech startup as one of the first team members, and has been instrumental in our success with customers, partners, and recruiting top talent. She has shaped our products, helped establish our engineering culture, and contributed to the overall vision of the customer experience. Karina also managed to have a tremendous impact while being universally admired and appreciated by everyone who worked with her.",
   },
   {
     id: 4,
@@ -92,7 +92,7 @@ const TESTIMONIALS: Testimonial[] = [
     image: "/images/testimonials/chris-crabtree.jpg",
     linkedinUrl: "https://www.linkedin.com/in/ccrabtree",
     quote:
-      "We worked with Karina and her team at Mutations to prototype an app for the commercial real estate industry. She quickly grasped our complex domain and delivered an intuitive, polished design that helped us communicate our vision to investors.",
+      "We worked with Karina and her team at Mutations to prototype an app that we are developing for the commercial real estate industry. I would absolutely recommend Karina as we were very happy with her ability to take our concept and give it the professional look and feel that we had envisioned. In addition to the prototype, we asked her to put together a short video of how the app worked which was very helpful in our next steps to fully developing the app for commercial use. If you are trying to get an app out of the concept phase to something that is commercially viable and visually appealing, I would definitely recommend Karina and her team.",
   },
   {
     id: 5,
@@ -103,7 +103,7 @@ const TESTIMONIALS: Testimonial[] = [
     image: "/images/testimonials/jeff-starr.jpg",
     linkedinUrl: "https://www.linkedin.com/in/jeffhstarr",
     quote:
-      "Karina can help you turn an app idea into a design that developers can start building. She has a talent for understanding both the user experience and the technical constraints, making her an excellent bridge between concept and implementation.",
+      "Karina can help you turn an app idea into a design that developers can start building. She took our product concept - and powerpoint screens from my partner - and created a fantastic Figma design of our app as well as a demo movie. I plan on hiring Karina again in the near future.",
   },
   {
     id: 6,
