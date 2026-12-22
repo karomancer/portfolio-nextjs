@@ -36,7 +36,7 @@ const CIRCLES = [
       "communicating technical concepts to the layman",
       "mentoring budding junior engineers",
       "designing frontend interview processes",
-      "advocating for web acessibility",
+      "advocating for web accessibility",
     ],
     logos: [
       "js",
